@@ -1,0 +1,8 @@
+pandas
+torch
+torchvision
+scikit-learn
+seaborn
+nbconvert
+notebook
+ipykernel
