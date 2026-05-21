@@ -6,3 +6,11 @@ seaborn
 nbconvert
 notebook
 ipykernel
+pandas
+torch
+torchvision
+scikit-learn
+seaborn
+nbconvert
+notebook
+ipykernel
